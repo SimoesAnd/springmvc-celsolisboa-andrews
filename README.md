@@ -1,5 +1,5 @@
 
-# tarefas-springmvc
+# springmvc-andrews
 
 Aplicação Spring Boot (MVC) simples para gerenciamento de tarefas via API REST.
 
